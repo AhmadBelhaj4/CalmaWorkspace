@@ -1,0 +1,94 @@
+:root {
+  /* 60 / 30 / 10 Night Library Palette (WCAG AA verified) */
+  --bg: #0d1412;
+  --surface: #1e302b;
+  --surface-2: #27403a;
+  --surface-elevated: #15211e;
+
+  --accent: #e9b872;
+  --accent-hover: #f2c888;
+  --accent-ink: #0d1412;
+  --accent-soft: rgba(233, 184, 114, 0.12);
+
+  --text: #ece7db;
+  --text-muted: #a7b4ae;
+  --border: rgba(236, 231, 219, 0.08);
+  --border-strong: rgba(236, 231, 219, 0.16);
+
+  --success: #6fcf9f;
+  --success-soft: rgba(111, 207, 159, 0.12);
+  --warning: #d9a441;
+  --warning-soft: rgba(217, 164, 65, 0.14);
+  --danger: #ee8d7b;
+  --danger-soft: rgba(238, 141, 123, 0.14);
+
+  /* Spacing scale (4px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+
+  /* Soft dark-tinted elevation (reserved for floating layers & hero frame) */
+  --shadow-sm: 0 2px 6px rgba(4, 8, 7, 0.25);
+  --shadow-md: 0 12px 28px rgba(4, 8, 7, 0.36);
+  --shadow-lg: 0 24px 56px rgba(4, 8, 7, 0.5);
+
+  /* Typography */
+  --font-display: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Instrument Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Fluid scale */
+  --text-hero: clamp(3.25rem, 6vw, 5.75rem);
+  --text-h2: clamp(2.25rem, 4vw, 3.5rem);
+  --text-page-title: clamp(1.75rem, 2.5vw, 2.25rem);
+  --text-body: clamp(1rem, 0.3vw + 0.92rem, 1.0625rem);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-ui: 260ms;
+  --dur-enter: 520ms;
+}
+
+@media print {
+  @page {
+    size: A5 portrait;
+    margin: 12mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #111614 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-container {
+    position: static !important;
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+    background: #ffffff !important;
+    color: #111614 !important;
+  }
+}

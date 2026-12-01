@@ -1,0 +1,241 @@
+.splitLayout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  background: var(--bg);
+}
+
+.asidePanel {
+  background: var(--surface-elevated);
+  border-right: 1px solid var(--border);
+  padding: 40px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.asideVisual {
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.quote {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 2.5vw, 2.35rem);
+  line-height: 1.15;
+  color: var(--text);
+}
+
+.quoteAuthor {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.formColumn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+  gap: 20px;
+}
+
+.formBox {
+  width: 100%;
+  max-width: 440px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.mobileBrand {
+  display: none;
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: 2.1rem;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+.subheading {
+  color: var(--text-muted);
+  font-size: 0.94rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pwdWrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.pwdWrap input {
+  padding-right: 44px;
+}
+
+.eyeBtn {
+  position: absolute;
+  right: 4px;
+  min-width: 36px;
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.eyeBtn:hover {
+  color: var(--text);
+}
+
+.strengthWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.strengthTrack {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+}
+
+.strengthBar {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--surface-2);
+}
+
+.strengthLabel {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.errorBanner {
+  background: var(--danger-soft);
+  color: var(--danger);
+  border: 1px solid rgba(238, 141, 123, 0.35);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.successBanner {
+  background: var(--success-soft);
+  color: var(--success);
+  border: 1px solid rgba(111, 207, 159, 0.35);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.linksRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.88rem;
+  padding-top: 6px;
+  border-top: 1px solid var(--border);
+}
+
+.demoBox {
+  width: 100%;
+  max-width: 440px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+}
+
+.demoSummary {
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.demoList {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.demoItem {
+  padding: 10px 12px;
+  background: var(--surface-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 0.84rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.demoCreds {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.mailboxPanel {
+  width: 100%;
+  max-width: 440px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px 20px;
+}
+
+.mailboxTitle {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.mailItem {
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.86rem;
+}
+
+@media (max-width: 900px) {
+  .splitLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .asidePanel {
+    display: none;
+  }
+
+  .mobileBrand {
+    display: inline-flex;
+    margin-bottom: 6px;
+  }
+
+  .formColumn {
+    padding: 28px 16px;
+  }
+}

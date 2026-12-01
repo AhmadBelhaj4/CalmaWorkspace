@@ -1,0 +1,50 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border);
+}
+
+.item {
+  border-bottom: 1px solid var(--border);
+}
+
+.trigger {
+  width: 100%;
+  min-height: 56px;
+  padding: 16px 4px;
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  text-align: left;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text);
+  cursor: pointer;
+  transition: color var(--dur-fast) var(--ease);
+}
+
+.trigger:hover {
+  color: var(--accent);
+}
+
+.icon {
+  color: var(--text-muted);
+  flex-shrink: 0;
+  transition: transform var(--dur-ui) var(--ease);
+}
+
+.iconOpen {
+  transform: rotate(180deg);
+  color: var(--accent);
+}
+
+.panel {
+  padding: 0 4px 18px;
+  color: var(--text-muted);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  max-width: 68ch;
+}

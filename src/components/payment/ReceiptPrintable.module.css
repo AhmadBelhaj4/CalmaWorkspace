@@ -1,0 +1,130 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ticket {
+  position: relative;
+  background: var(--surface-elevated);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.perforationTop,
+.perforationBottom {
+  height: 10px;
+  background: repeating-linear-gradient(
+    90deg,
+    transparent 0,
+    transparent 8px,
+    var(--border-strong) 8px,
+    var(--border-strong) 14px
+  );
+  opacity: 0.55;
+}
+
+.inner {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.sub {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+
+.numBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.receiptNum {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.dateMeta {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.divider {
+  border-top: 1px dashed var(--border-strong);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.label {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+
+.val {
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+}
+
+.totalAmt {
+  font-size: 1.3rem;
+  color: var(--accent);
+}
+
+.footnote {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+@media print {
+  .ticket {
+    background: #ffffff !important;
+    color: #111614 !important;
+    border: 1px solid #cccccc !important;
+  }
+
+  .receiptNum,
+  .totalAmt {
+    color: #111614 !important;
+  }
+
+  .totalRow {
+    background: #f5f5f5 !important;
+    border-color: #cccccc !important;
+  }
+}
