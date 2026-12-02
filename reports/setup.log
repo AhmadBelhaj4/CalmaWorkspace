@@ -1,0 +1,25 @@
+=== Calma WorkSpace Verification Setup Log ===
+Date: 2026-12-01
+
+1. Baseline build:
+   Command: npm run build
+   Result: PASS (tsc -b && vite build -> 2292 modules, 0 TS errors)
+
+2. Baseline existing test suite:
+   Command: npm test
+   Result: PASS (2 files, 31/31 tests passed: rules.test.ts 21, services.test.ts 10)
+
+3. Baseline coverage (src/domain):
+   Command: npx vitest run --coverage --coverage.include="src/domain/**" src/domain/__tests__/rules.test.ts
+   Result: src/domain/rules.ts = 80.44% Stmts, 72.72% Branch, 100% Funcs, 80.44% Lines
+
+4. Verification packages installed:
+   @playwright/test, @vitest/coverage-v8@^2.1.8, @axe-core/playwright
+   Browser binary: C:\Program Files\Google\Chrome\Application\chrome.exe
+
+5. Oracle + L1/L2 tests:
+   tests/unit/oracle-rules.test.ts: 13/13 PASS (including 500-case seeded PRNG property check)
+   tests/service/services-l2.test.ts: 6/7 PASS, 1 FAIL (B11 Past Booking -> DEF-001)
+
+6. Mutation sanity check:
+   7/7 mutants killed on temporary copy (0 survived)

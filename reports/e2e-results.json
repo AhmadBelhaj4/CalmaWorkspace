@@ -1,0 +1,696 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/epic3-4-rooms-search.spec.ts",
+      "tests/e2e/epic5-6-booking-rules.spec.ts",
+      "tests/e2e/epic7-8-9-pay-plan.spec.ts",
+      "--project=desktop"
+    ],
+    "configFile": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\playwright.config.ts",
+    "rootDir": "C:/Users/USER/Documents/Study/D-IINFO/ProjetScrum2/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/USER/Documents/Study/D-IINFO/ProjetScrum2/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "desktop",
+        "name": "desktop",
+        "testDir": "C:/Users/USER/Documents/Study/D-IINFO/ProjetScrum2/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 35000
+      },
+      {
+        "outputDir": "C:/Users/USER/Documents/Study/D-IINFO/ProjetScrum2/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "tablet",
+        "name": "tablet",
+        "testDir": "C:/Users/USER/Documents/Study/D-IINFO/ProjetScrum2/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 35000
+      },
+      {
+        "outputDir": "C:/Users/USER/Documents/Study/D-IINFO/ProjetScrum2/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "mobile",
+        "name": "mobile",
+        "testDir": "C:/Users/USER/Documents/Study/D-IINFO/ProjetScrum2/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 35000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "desktop",
+        "testDir": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\tests\\e2e",
+        "snapshotDir": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\tests\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 35000,
+        "use": {
+          "baseURL": "http://localhost:5176",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "launchOptions": {
+            "executablePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "desktop"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/e2e-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": {
+      "command": "npx vite --port 5176 --strictPort",
+      "url": "http://localhost:5176",
+      "reuseExistingServer": true,
+      "timeout": 30000
+    }
+  },
+  "suites": [
+    {
+      "title": "epic3-4-rooms-search.spec.ts",
+      "file": "epic3-4-rooms-search.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Epic 3 & Epic 4 — Rooms, Rules & Availability (A3.1–A4.3)",
+          "file": "epic3-4-rooms-search.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "A3.1b, A3.2a, A3.3a, A3.3b Room CRUD validation and future-booking delete guard",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 35000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8781,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T22:51:42.358Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9ffb882135ec2186e383-6290199a6d2ef37be7ae",
+              "file": "epic3-4-rooms-search.spec.ts",
+              "line": 10,
+              "column": 3
+            },
+            {
+              "title": "A3.4a & A3.4b Rules configuration enforced and invalid rules refused",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 35000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7331,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T22:51:51.394Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9ffb882135ec2186e383-a32d1f4dbe188bfdfaf9",
+              "file": "epic3-4-rooms-search.spec.ts",
+              "line": 47,
+              "column": 3
+            },
+            {
+              "title": "A4.1b, A4.2a, A4.3a Empty state, room details modal, equipment filters & reset",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 35000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6989,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T22:51:58.739Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9ffb882135ec2186e383-6c5e0d8af0669fb722f5",
+              "file": "epic3-4-rooms-search.spec.ts",
+              "line": 69,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "epic5-6-booking-rules.spec.ts",
+      "file": "epic5-6-booking-rules.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Epic 5 & Epic 6 — Bookings & Rules (A5.1–A6.5)",
+          "file": "epic5-6-booking-rules.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "A5.2b, A5.3a, A5.3b, A6.5a Nature matching & client isolation",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 35000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9295,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T22:52:05.768Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "baaff26323df58197d3f-40ada0b183bea521f9b0",
+              "file": "epic5-6-booking-rules.spec.ts",
+              "line": 10,
+              "column": 3
+            },
+            {
+              "title": "A5.4a, A5.4b, A5.4c, A5.4d, A5.4e Modify upcoming booking, overlap self, block paid/past",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 35000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 8109,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('status')\nExpected substring: \u001b[32m\"Réservation mise à jour\"\u001b[39m\nError: strict mode violation: getByRole('status') resolved to 2 elements:\n    1) <div role=\"status\" class=\"_toast_tqoal_14 _success_tqoal_30\">…</div> aka getByText('Réservation confirmée pour Cabine Jasmin×')\n    2) <div role=\"status\" class=\"_toast_tqoal_14 _success_tqoal_30\">…</div> aka getByText('Réservation mise à jour×')\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('status') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('status')\u001b[22m\n\u001b[2m    3 × locator resolved to <div role=\"status\" class=\"_toast_tqoal_14 _success_tqoal_30\">…</div>\u001b[22m\n\u001b[2m      - unexpected value \"Réservation confirmée pour Cabine Jasmin×\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('status')\nExpected substring: \u001b[32m\"Réservation mise à jour\"\u001b[39m\nError: strict mode violation: getByRole('status') resolved to 2 elements:\n    1) <div role=\"status\" class=\"_toast_tqoal_14 _success_tqoal_30\">…</div> aka getByText('Réservation confirmée pour Cabine Jasmin×')\n    2) <div role=\"status\" class=\"_toast_tqoal_14 _success_tqoal_30\">…</div> aka getByText('Réservation mise à jour×')\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('status') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('status')\u001b[22m\n\u001b[2m    3 × locator resolved to <div role=\"status\" class=\"_toast_tqoal_14 _success_tqoal_30\">…</div>\u001b[22m\n\u001b[2m      - unexpected value \"Réservation confirmée pour Cabine Jasmin×\"\u001b[22m\n\n    at C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\tests\\e2e\\epic5-6-booking-rules.spec.ts:63:44",
+                        "location": {
+                          "file": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\tests\\e2e\\epic5-6-booking-rules.spec.ts",
+                          "column": 44,
+                          "line": 63
+                        },
+                        "snippet": " \u001b[90m 61 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mselectOption(\u001b[32m'#edit-end'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'780'\u001b[39m)\u001b[33m;\u001b[39m \u001b[90m// 13:00\u001b[39m\n \u001b[90m 62 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mclick(\u001b[32m'button:has-text(\"Enregistrer\")'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 63 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'status'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'Réservation mise à jour'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 64 |\u001b[39m     \u001b[36mawait\u001b[39m expect(targetCard)\u001b[33m.\u001b[39mtoContainText(\u001b[32m'24,00 DT'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 65 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 66 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\tests\\e2e\\epic5-6-booking-rules.spec.ts",
+                            "column": 44,
+                            "line": 63
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('status')\nExpected substring: \u001b[32m\"Réservation mise à jour\"\u001b[39m\nError: strict mode violation: getByRole('status') resolved to 2 elements:\n    1) <div role=\"status\" class=\"_toast_tqoal_14 _success_tqoal_30\">…</div> aka getByText('Réservation confirmée pour Cabine Jasmin×')\n    2) <div role=\"status\" class=\"_toast_tqoal_14 _success_tqoal_30\">…</div> aka getByText('Réservation mise à jour×')\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('status') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('status')\u001b[22m\n\u001b[2m    3 × locator resolved to <div role=\"status\" class=\"_toast_tqoal_14 _success_tqoal_30\">…</div>\u001b[22m\n\u001b[2m      - unexpected value \"Réservation confirmée pour Cabine Jasmin×\"\u001b[22m\n\n\n  61 |     await page.selectOption('#edit-end', '780'); // 13:00\n  62 |     await page.click('button:has-text(\"Enregistrer\")');\n> 63 |     await expect(page.getByRole('status')).toContainText('Réservation mise à jour');\n     |                                            ^\n  64 |     await expect(targetCard).toContainText('24,00 DT');\n  65 |   });\n  66 |\n    at C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\tests\\e2e\\epic5-6-booking-rules.spec.ts:63:44"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T22:52:15.075Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\test-results\\epic5-6-booking-rules-Epic-8b6c8-verlap-self-block-paid-past-desktop\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\test-results\\epic5-6-booking-rules-Epic-8b6c8-verlap-self-block-paid-past-desktop\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\test-results\\epic5-6-booking-rules-Epic-8b6c8-verlap-self-block-paid-past-desktop\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\tests\\e2e\\epic5-6-booking-rules.spec.ts",
+                        "column": 44,
+                        "line": 63
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "baaff26323df58197d3f-ff8cd6f17773f38e128e",
+              "file": "epic5-6-booking-rules.spec.ts",
+              "line": 32,
+              "column": 3
+            },
+            {
+              "title": "A5.5a Gérant views all reservations with filters",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 35000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4543,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T22:52:24.121Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "baaff26323df58197d3f-d7eb3b22cb10146d7f68",
+              "file": "epic5-6-booking-rules.spec.ts",
+              "line": 67,
+              "column": 3
+            },
+            {
+              "title": "A6.3a Max duration (>4h) blocked in BookingDrawer unless Journée complète",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 35000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4878,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T22:52:28.962Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "baaff26323df58197d3f-9cff2b56dcf7510a4285",
+              "file": "epic5-6-booking-rules.spec.ts",
+              "line": 75,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "epic7-8-9-pay-plan.spec.ts",
+      "file": "epic7-8-9-pay-plan.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Epic 7, 8 & 9 — Pricing, Payments, Planning, Occupancy & Cancel (A7.1–A9.3)",
+          "file": "epic7-8-9-pay-plan.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "A7.1a, A7.1b, A7.2b, A7.2c Gérant updates rates; client sees capped min() price live",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 35000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 9847,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('alert')\nExpected substring: \u001b[32m\"positifs\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('alert') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('alert')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('alert')\nExpected substring: \u001b[32m\"positifs\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('alert') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('alert')\u001b[22m\n\n    at C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\tests\\e2e\\epic7-8-9-pay-plan.spec.ts:19:43",
+                        "location": {
+                          "file": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\tests\\e2e\\epic7-8-9-pay-plan.spec.ts",
+                          "column": 43,
+                          "line": 19
+                        },
+                        "snippet": " \u001b[90m 17 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mfill(\u001b[32m'input[aria-label=\"Tarif horaire Réunion\"]'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'-5'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 18 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mclick(\u001b[32m'button:has-text(\"Enregistrer les tarifs\")'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 19 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'alert'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'positifs'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 20 |\u001b[39m\n \u001b[90m 21 |\u001b[39m     \u001b[90m// Set Réunion hourly=50, daily=150 -> 4h = 200 capped at 150\u001b[39m\n \u001b[90m 22 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mfill(\u001b[32m'input[aria-label=\"Tarif horaire Réunion\"]'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'50'\u001b[39m)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\tests\\e2e\\epic7-8-9-pay-plan.spec.ts",
+                            "column": 43,
+                            "line": 19
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('alert')\nExpected substring: \u001b[32m\"positifs\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('alert') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('alert')\u001b[22m\n\n\n  17 |     await page.fill('input[aria-label=\"Tarif horaire Réunion\"]', '-5');\n  18 |     await page.click('button:has-text(\"Enregistrer les tarifs\")');\n> 19 |     await expect(page.getByRole('alert')).toContainText('positifs');\n     |                                           ^\n  20 |\n  21 |     // Set Réunion hourly=50, daily=150 -> 4h = 200 capped at 150\n  22 |     await page.fill('input[aria-label=\"Tarif horaire Réunion\"]', '50');\n    at C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\tests\\e2e\\epic7-8-9-pay-plan.spec.ts:19:43"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T22:52:33.876Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\test-results\\epic7-8-9-pay-plan-Epic-7--9b59f--sees-capped-min-price-live-desktop\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\test-results\\epic7-8-9-pay-plan-Epic-7--9b59f--sees-capped-min-price-live-desktop\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\test-results\\epic7-8-9-pay-plan-Epic-7--9b59f--sees-capped-min-price-live-desktop\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\tests\\e2e\\epic7-8-9-pay-plan.spec.ts",
+                        "column": 43,
+                        "line": 19
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "88f6f9e0652cb5fbde89-b9987ec07337d76fb1bf",
+              "file": "epic7-8-9-pay-plan.spec.ts",
+              "line": 10,
+              "column": 3
+            },
+            {
+              "title": "A7.3b, A7.4b, A7.5a, A7.6a Payment validation, print A5 layout, history filters & client receipts",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 35000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 10520,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.print-only-container')\nExpected: visible\nReceived: hidden\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.print-only-container') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.print-only-container')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"_wrap_1kq9t_1 print-only-container\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.print-only-container')\nExpected: visible\nReceived: hidden\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.print-only-container') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.print-only-container')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"_wrap_1kq9t_1 print-only-container\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n    at C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\tests\\e2e\\epic7-8-9-pay-plan.spec.ts:57:57",
+                        "location": {
+                          "file": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\tests\\e2e\\epic7-8-9-pay-plan.spec.ts",
+                          "column": 57,
+                          "line": 57
+                        },
+                        "snippet": " \u001b[90m 55 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'button:has-text(\"Imprimer\")'\u001b[39m)\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 56 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39memulateMedia({ media\u001b[33m:\u001b[39m \u001b[32m'print'\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 57 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.print-only-container'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 58 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({ path\u001b[33m:\u001b[39m \u001b[32m'reports/evidence/A7.4b-print.png'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 59 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39memulateMedia({ media\u001b[33m:\u001b[39m \u001b[32m'screen'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 60 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mclick(\u001b[32m'button[aria-label=\"Fermer la fenêtre\"]'\u001b[39m)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\tests\\e2e\\epic7-8-9-pay-plan.spec.ts",
+                            "column": 57,
+                            "line": 57
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.print-only-container')\nExpected: visible\nReceived: hidden\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.print-only-container') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.print-only-container')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"_wrap_1kq9t_1 print-only-container\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n\n  55 |     await page.locator('button:has-text(\"Imprimer\")').first().click();\n  56 |     await page.emulateMedia({ media: 'print' });\n> 57 |     await expect(page.locator('.print-only-container')).toBeVisible();\n     |                                                         ^\n  58 |     await page.screenshot({ path: 'reports/evidence/A7.4b-print.png' });\n  59 |     await page.emulateMedia({ media: 'screen' });\n  60 |     await page.click('button[aria-label=\"Fermer la fenêtre\"]');\n    at C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\tests\\e2e\\epic7-8-9-pay-plan.spec.ts:57:57"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T22:52:44.483Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\test-results\\epic7-8-9-pay-plan-Epic-7--ad02e-ory-filters-client-receipts-desktop\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\test-results\\epic7-8-9-pay-plan-Epic-7--ad02e-ory-filters-client-receipts-desktop\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\test-results\\epic7-8-9-pay-plan-Epic-7--ad02e-ory-filters-client-receipts-desktop\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\USER\\Documents\\Study\\D-IINFO\\ProjetScrum2\\tests\\e2e\\epic7-8-9-pay-plan.spec.ts",
+                        "column": 57,
+                        "line": 57
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "88f6f9e0652cb5fbde89-76f634daf625a53900a7",
+              "file": "epic7-8-9-pay-plan.spec.ts",
+              "line": 37,
+              "column": 3
+            },
+            {
+              "title": "A8.1b, A8.2a, A8.2b Suivi empty day & Gérant occupancy updates on new booking",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 35000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12908,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T22:52:55.946Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "88f6f9e0652cb5fbde89-c6b4894eab5eaa0b3733",
+              "file": "epic7-8-9-pay-plan.spec.ts",
+              "line": 69,
+              "column": 3
+            },
+            {
+              "title": "A9.3a & A9.3b Cancel unpaid booking frees slot; cancel paid booking refused",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 35000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15072,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T22:53:09.064Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "88f6f9e0652cb5fbde89-664be4d8a455e3a41bda",
+              "file": "epic7-8-9-pay-plan.spec.ts",
+              "line": 100,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-01T22:51:39.831Z",
+    "duration": 104688.707,
+    "expected": 8,
+    "skipped": 0,
+    "unexpected": 3,
+    "flaky": 0
+  }
+}
