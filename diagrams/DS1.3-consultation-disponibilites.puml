@@ -1,0 +1,26 @@
+@startuml DS1.3 - Consulter les disponibilités (US4.1, US4.2, US4.3)
+title DS1.3 — Consulter les disponibilités (US4.1, US4.2, US4.3)
+
+actor "Client" as C
+participant "IHM" as I
+participant "Services" as S
+participant "BD simulée\n(localStorage)" as B
+
+C -> I : Choisir date, créneau et nombre de personnes
+
+opt Filtre type ou équipement
+    C -> I : Filtrer les salles
+end
+
+I -> S : Lister les salles
+S -> B : Lire salles et réservations
+S -> S : Écarter salles occupées et sous-capacité
+S --> I : Salles disponibles
+I --> C : Afficher la liste filtrée
+
+C -> I : Ouvrir le détail d'une salle
+I -> S : Charger le détail
+S --> I : Capacité, type, équipements
+I --> C : Afficher le détail
+
+@enduml

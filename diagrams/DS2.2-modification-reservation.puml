@@ -1,0 +1,28 @@
+@startuml DS2.2 - Modifier une réservation à venir (US5.4)
+title DS2.2 — Modifier une réservation à venir (US5.4)\nRègles : R6, R7, R10
+
+actor "Client" as C
+participant "IHM" as I
+participant "Services" as S
+participant "BD simulée\n(localStorage)" as B
+
+C -> I : Ouvrir « Mes réservations »
+I -> S : Lister mes réservations
+S -> B : Lire les réservations du client
+S --> I : Liste des réservations
+I --> C : Afficher les réservations
+
+C -> I : Modifier le créneau
+I -> S : Mettre à jour la réservation
+S -> S : Vérifier la possession et le futur
+S -> S : Recontrôler chevauchement et battement
+
+alt Conflit détecté
+    S --> I : Erreur CONFLICT
+else Créneau libre
+    S -> B : Écrire la réservation modifiée
+    S --> I : Réservation mise à jour
+    I --> C : Confirmer la modification
+end
+
+@enduml

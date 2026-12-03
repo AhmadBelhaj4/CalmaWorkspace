@@ -1,0 +1,23 @@
+@startuml DS3.2 - Planning du jour et occupation (US8.1, US8.2)
+title DS3.2 — Consulter le planning du jour et l'occupation (US8.1, US8.2)\nRègle : R1
+
+actor "Agent de suivi" as Su
+actor "Gérant" as G
+participant "IHM" as I
+participant "Services" as S
+participant "BD simulée\n(localStorage)" as B
+
+Su -> I : Ouvrir le planning du jour
+I -> S : Charger le planning
+S -> S : Vérifier le rôle suivi ou gérant
+S -> B : Lire les réservations du jour
+S --> I : Réservations triées par heure
+I --> Su : Afficher la timeline du jour
+
+G -> I : Ouvrir les statistiques d'occupation
+I -> S : Calculer le taux d'occupation
+S -> B : Lire salles et réservations
+S --> I : Taux et graphiques
+I --> G : Afficher le rapport d'occupation
+
+@enduml

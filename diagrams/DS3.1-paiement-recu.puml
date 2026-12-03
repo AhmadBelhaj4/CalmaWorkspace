@@ -1,0 +1,29 @@
+@startuml DS3.1 - Calculer le prix, encaisser et émettre le reçu (US7.2, US7.3, US7.4)
+title DS3.1 — Calculer le prix, encaisser et émettre le reçu (US7.2, US7.3, US7.4)\nRègles : R1, R12
+
+actor "Client" as C
+actor "Agent de paiement" as A
+participant "IHM" as I
+participant "Services" as S
+participant "BD simulée\n(localStorage)" as B
+
+C -> I : Choisir créneau ou journée complète
+I -> S : Calculer le prix
+S -> S : Appliquer le tarif horaire ou journalier
+S --> I : Prix calculé
+I --> C : Afficher le prix avant confirmation
+
+A -> I : Enregistrer le paiement
+I -> S : Enregistrer le paiement
+S -> S : Vérifier réservation active et montant exact
+
+alt Déjà payé ou montant erroné
+    S --> I : Erreur ALREADY_PAID ou VALIDATION_ERROR
+else Contrôles validés
+    S -> S : Générer le numéro de reçu
+    S -> B : Écrire le paiement et le compteur
+    S --> I : Paiement enregistré
+    I --> A : Afficher le reçu imprimable
+end
+
+@enduml

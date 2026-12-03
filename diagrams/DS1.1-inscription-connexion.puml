@@ -1,0 +1,34 @@
+@startuml DS1.1 - Inscription puis connexion (US1.1, US2.1)
+title DS1.1 — Inscription puis connexion (US1.1, US2.1)\nRègles : R1, R2
+
+actor "Visiteur" as V
+participant "IHM" as I
+participant "Services" as S
+participant "BD simulée\n(localStorage)" as B
+
+V -> I : Saisir profil et identifiants
+I -> S : Créer le compte
+S -> S : Hacher le mot de passe\n(SHA-256 + sel)
+S -> B : Vérifier l'unicité de l'e-mail
+
+alt E-mail déjà utilisé
+    S --> I : Erreur CONFLICT
+else E-mail libre
+    S -> B : Écrire l'utilisateur haché
+    S --> I : Compte créé
+end
+
+V -> I : Se connecter
+I -> S : Authentifier les identifiants
+S -> B : Lire l'utilisateur
+S -> S : Comparer le haché
+
+alt Identifiants invalides
+    S --> I : Accès refusé
+else Identifiants valides
+    S -> B : Écrire la session (jeton)
+    S --> I : Session + rôle
+    I --> V : Rediriger selon le rôle
+end
+
+@enduml

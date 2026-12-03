@@ -1,0 +1,27 @@
+@startuml DS1.2 - Ajouter une salle et les règles (US3.1, US3.4)
+title DS1.2 — Ajouter une salle et les règles (US3.1, US3.4)\nRègle : R1
+
+actor "Gérant" as G
+participant "IHM" as I
+participant "Services" as S
+participant "BD simulée\n(localStorage)" as B
+
+G -> I : Saisir la salle (nom, type, capacité, équipements)
+I -> S : Créer la salle
+S -> S : Vérifier le rôle Gérant
+S -> B : Vérifier l'unicité du nom
+
+alt Nom déjà utilisé
+    S --> I : Erreur CONFLICT
+else Nom libre
+    S -> B : Écrire la salle
+    S --> I : Salle créée
+    I --> G : Rafraîchir la liste des salles
+end
+
+G -> I : Saisir les règles (ouverture, durée max, battement)
+I -> S : Enregistrer les règles
+S -> B : Écrire les réglages
+S --> I : Règles enregistrées
+
+@enduml

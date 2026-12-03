@@ -1,0 +1,29 @@
+@startuml DS2.1 - Réserver en groupe avec contrôle des règles (US5.1, US5.2, US6.1-US6.5)
+title DS2.1 — Réserver en groupe avec contrôle des règles (US5.1, US5.2, US6.1 à US6.5)\nRègles : R3 à R9, R13
+
+actor "Client" as C
+participant "IHM" as I
+participant "Services" as S
+participant "BD simulée\n(localStorage)" as B
+
+C -> I : Choisir nature, créneau et participants
+I -> S : Lister les salles compatibles
+S -> B : Lire salles et réservations
+S -> S : Filtrer par type selon la nature
+S --> I : Salles de type adapté et libres
+
+I -> S : Créer la réservation
+S -> S : Contrôler grille, ouverture et futur
+S -> S : Contrôler chevauchement et battement
+
+alt Règle violée (R6/R7/R8/R9)
+    S --> I : Erreur CONFLICT ou VALIDATION_ERROR
+    I --> C : Afficher le message clair
+else Règles respectées
+    S -> S : Contrôler capacité et durée max
+    S -> B : Relire puis écrire la réservation
+    S --> I : Réservation confirmée
+    I --> C : Afficher la confirmation
+end
+
+@enduml
